@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة تسجيل الخول </title>
+    <style>
+        .h4class{
+            color: rgb(38, 12, 241);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-style: normal;
+        }
+        body{
+            background-color: rgb(6, 87, 137);
+        }
+        label{
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>الأسم قصي مؤمن سلطان </h1>
+    <center>
+        <table border="3">
+           
+            <tr>
+                <h4 class="h4class">صفحة تسجيل الدخول</h4>
+                <td>
+                     <center>
+                        <h4 class="h4class">صفحة تسجيل الدخول</h4>
+                     </center>
+                    <form action="">
+                        
+                        <div>
+                            <label for="q1">ادخل اسم المستخدم:</label>
+                            <input  required id="q1" size="30" type="text" placeholder="ادخل اسم المستخدم">
+                        </div>
+                        <br>
+                        <div>
+                           <label for="q2">ادخل كلمة السر :</label>
+                            <input required id="q2" size="32" type="password" placeholder="ادخل كلمة السر ">
+                        </div>
+                        <br>
+                        <div>
+                            <label for="q3">ادخل البريد الاكتروني :</label>
+                            <input required id="q3" size="27.5" placeholder="ادخل البريد الاكتروني " type="email">
+                        </div>
+                        <br>
+                        <div>
+                        <select required style="width: 100%;" size="1" name="" id="w1">
+                            <optgroup  style="background-color:bisque ; color: rgb(67, 66, 71); " label="قائمة الدول ">
+                                <option selected disabled value="">اختار مكان الاقامه</option>
+                                <option value="اليمن">اليمن</option>
+                                <option value="قطر">قطر</option>
+                                <option value="العراق">العراق</option>
+                                <option value="مصر">مصر</option>
+                                <option value="سوريا">سوريا</option>
+                                <option value="البحرين">البحرين</option>
+                            </optgroup>
+                        </select>
+                        </div>
+                        <br>
+                        <div>
+                            <label for="">الجنس</label>
+                            <br>
+                            <label for="">ذكر:</label>
+                            <input required name="a" type="radio">
+                            <label for="">انثئ</label>
+                            <input required name="a" type="radio">
+                            <label for="">افضل عدم الأجابه</label>
+                            <input required name="a" type="radio">                 
+                        </div>
+                        <br>
+                        <hr>
+                        <label for="">اللغات البرمجية التي تعلمتها</label>
+                        <div> 
+                            <label for="">++c :</label>
+                            <input type="checkbox">
+                        </div>
+                        <div> 
+                            <label for="">java :</label>
+                            <input type="checkbox">
+                        </div>
+                        <div> 
+                            <label for="">html:</label>
+                            <input type="checkbox">
+                        </div>
+                        <div> 
+                            <label for="">css:</label>
+                            <input type="checkbox">
+                        </div>
+                        <br>
+                        <label for="aa">اكتب نبذة عن نفسك</label>
+                        <div>
+                            <textarea maxlength="150" cols="21" rows="7" name="" id="aa"></textarea>
+                        </div>
+                        <hr>
+                     <input style="background-color: green;" type="submit" value="دخول">
+                     <input style="background-color: red;" type="reset">
+            
+                    </form>
+                </td>
+
+            </tr>
+
+        </table>
+    </center>
+</body>
+</html>
